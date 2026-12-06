@@ -10,7 +10,8 @@
   <p>
     <a href="mailto:nazeerahmedkhaskhelin51@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
     <a href="https://www.linkedin.com/in/nazeer-ahmed-971382327/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-    <a href="https://nazeer-ahmed-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
+    <a href="https://nazeer-ahmed-cs.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white"/></a>
+    <a href="https://nazeer-ahmed-portfolio.vercel.app"><img src="https://img.shields.io/badge/React%20Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
     <a href="https://github.com/nazeer-ahmed-cs"><img src="https://komarev.com/ghpvc/?username=nazeer-ahmed-cs&color=blue&style=flat-square"/></a>
   </p>
 </div>
@@ -131,5 +132,5 @@ A neon, CRT-styled arcade platform with five playable cabinets, synthesized audi
 
 - **LinkedIn:** [nazeer-ahmed-971382327](https://www.linkedin.com/in/nazeer-ahmed-971382327/)
 - **Email:** [nazeerahmedkhaskhelin51@gmail.com](mailto:nazeerahmedkhaskhelin51@gmail.com)
-- **Portfolio:** [nazeer-ahmed-portfolio.vercel.app](https://nazeer-ahmed-portfolio.vercel.app)
+- **Portfolio:** [nazeer-ahmed-cs.github.io](https://nazeer-ahmed-cs.github.io) · [React portfolio](https://nazeer-ahmed-portfolio.vercel.app)
 - **Location:** Sukkur, Pakistan
