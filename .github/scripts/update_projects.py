@@ -35,6 +35,14 @@ FALLBACK_DESCRIPTIONS = {
     "shopkit": "Responsive e-commerce storefront UI built with React, TypeScript, and Vite.",
 }
 
+# Manually pinned projects that are not in the public repo list (e.g. private
+# repos). These rows are kept on every refresh.
+MANUAL_ROWS = [
+    "| [Nazeer Ahmed — Portfolio (GitHub Pages)](https://nazeer-ahmed-cs.github.io) "
+    "| Original personal portfolio built with HTML, CSS, and JavaScript, hosted on GitHub Pages. "
+    "| `HTML` `CSS` `JavaScript` | [Live](https://nazeer-ahmed-cs.github.io) |",
+]
+
 # Curated in the "Featured Projects" section, so keep them out of the table.
 FEATURED = {
     "Kisan-Saathi",
@@ -83,7 +91,7 @@ def clean(text: str, limit: int = 110) -> str:
 
 
 def build_table(repos: list[dict]) -> str:
-    rows = []
+    rows = list(MANUAL_ROWS)
     for repo in repos:
         name = repo["name"]
         if repo.get("fork") or repo.get("archived"):
