@@ -87,6 +87,11 @@ A neon, CRT-styled arcade platform with five playable cabinets, synthesized audi
 [🔗 Live App](https://arcade-gaming-rho.vercel.app) · [📂 Source](https://github.com/nazeer-ahmed-cs/arcade-gaming)
 `React` `TypeScript` `Vite` `Game Dev`
 
+### 🌐 Personal Portfolio
+My original GitHub Pages portfolio, plus a newer React + Vite build — projects, skills, education, and a downloadable resume.
+[🔗 Original](https://nazeer-ahmed-cs.github.io) · [🔗 React Version](https://nazeer-ahmed-portfolio.vercel.app)
+`HTML` `CSS` `JavaScript` `React` `Vite` `GitHub Pages` `Vercel`
+
 ---
 
 ## More Projects
@@ -94,7 +99,6 @@ A neon, CRT-styled arcade platform with five playable cabinets, synthesized audi
 <!-- PROJECTS:START -->
 | Project | Description | Stack | Demo |
 | :------ | :---------- | :---- | :--- |
-| [Nazeer Ahmed — Portfolio (GitHub Pages)](https://nazeer-ahmed-cs.github.io) | Original personal portfolio built with HTML, CSS, and JavaScript, hosted on GitHub Pages. | `HTML` `CSS` `JavaScript` | [Live](https://nazeer-ahmed-cs.github.io) |
 | [nazeer-ahmed-portfolio](https://github.com/nazeer-ahmed-cs/nazeer-ahmed-portfolio) | Modern responsive personal portfolio built with React and Vite | `JavaScript` | [Live](https://nazeer-ahmed-portfolio.vercel.app) |
 | [shopkit](https://github.com/nazeer-ahmed-cs/shopkit) | Responsive e-commerce storefront UI built with React, TypeScript, and Vite. | `TypeScript` | [Live](https://shopkit-nine.vercel.app) |
 | [Student-Management-System](https://github.com/nazeer-ahmed-cs/Student-Management-System) | C++ Student Management System for managing records, courses, and academic performance | `C++` | — |
