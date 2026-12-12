@@ -99,6 +99,7 @@ My original GitHub Pages portfolio, plus a newer React + Vite build — projects
 <!-- PROJECTS:START -->
 | Project | Description | Stack | Demo |
 | :------ | :---------- | :---- | :--- |
+| [RivalWatch](https://github.com/nazeer-ahmed-cs/RivalWatch) | RivalWatch | `TypeScript` | [Live](https://rivalwatch-eta.vercel.app) |
 | [nazeer-ahmed-portfolio](https://github.com/nazeer-ahmed-cs/nazeer-ahmed-portfolio) | Modern responsive personal portfolio built with React and Vite | `JavaScript` | [Live](https://nazeer-ahmed-portfolio.vercel.app) |
 | [shopkit](https://github.com/nazeer-ahmed-cs/shopkit) | Responsive e-commerce storefront UI built with React, TypeScript, and Vite. | `TypeScript` | [Live](https://shopkit-nine.vercel.app) |
 | [Student-Management-System](https://github.com/nazeer-ahmed-cs/Student-Management-System) | C++ Student Management System for managing records, courses, and academic performance | `C++` | — |
