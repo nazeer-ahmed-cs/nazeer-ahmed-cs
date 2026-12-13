@@ -114,14 +114,14 @@ My original GitHub Pages portfolio, plus a newer React + Vite build — projects
 
 <p align="center">
   <a href="https://github.com/nazeer-ahmed-cs">
-    <img height="170" src="https://github-stats-extended.vercel.app/api?username=nazeer-ahmed-cs&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Nazeer's GitHub stats"/>
+    <img height="170" src="https://github-stats-extended.vercel.app/api?username=nazeer-ahmed-cs&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&v=202612130935" alt="Nazeer's GitHub stats"/>
   </a>
   <a href="https://github.com/nazeer-ahmed-cs">
-    <img height="170" src="https://streak-stats.demolab.com/?user=nazeer-ahmed-cs&theme=tokyonight&hide_border=true" alt="Nazeer's GitHub streak"/>
+    <img height="170" src="https://streak-stats.demolab.com/?user=nazeer-ahmed-cs&theme=tokyonight&hide_border=true&v=202612130935" alt="Nazeer's GitHub streak"/>
   </a>
 </p>
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nazeer-ahmed-cs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nazeer-ahmed-cs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&v=202612130935" alt="Top languages"/>
 </p>
 
 ### 🐍 Contribution Snake
@@ -130,7 +130,7 @@ My original GitHub Pages portfolio, plus a newer React + Vite build — projects
   <img src="https://raw.githubusercontent.com/nazeer-ahmed-cs/nazeer-ahmed-cs/output/github-snake-dark.svg" alt="Contribution snake animation"/>
 </p>
 
-> 📈 Stats are live and auto-refreshing. The contribution snake is regenerated **daily** by GitHub Actions — no manual updates needed.
+> 📈 The stats cards are cached by their third-party providers, so a GitHub Actions workflow rotates their cache-busting URL **daily** to force a refresh. The contribution snake is also regenerated **daily** — no manual updates needed.
 
 ---
 
