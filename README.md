@@ -114,14 +114,14 @@ My original GitHub Pages portfolio, plus a newer React + Vite build — projects
 
 <p align="center">
   <a href="https://github.com/nazeer-ahmed-cs">
-    <img height="170" src="https://github-stats-extended.vercel.app/api?username=nazeer-ahmed-cs&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&v=202612130935" alt="Nazeer's GitHub stats"/>
+    <img height="170" src="https://github-stats-extended.vercel.app/api?username=nazeer-ahmed-cs&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&v=202612130936" alt="Nazeer's GitHub stats"/>
   </a>
   <a href="https://github.com/nazeer-ahmed-cs">
-    <img height="170" src="https://streak-stats.demolab.com/?user=nazeer-ahmed-cs&theme=tokyonight&hide_border=true&v=202612130935" alt="Nazeer's GitHub streak"/>
+    <img height="170" src="https://streak-stats.demolab.com/?user=nazeer-ahmed-cs&theme=tokyonight&hide_border=true&v=202612130936" alt="Nazeer's GitHub streak"/>
   </a>
 </p>
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nazeer-ahmed-cs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&v=202612130935" alt="Top languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nazeer-ahmed-cs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&v=202612130936" alt="Top languages"/>
 </p>
 
 ### 🐍 Contribution Snake
