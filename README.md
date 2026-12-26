@@ -99,6 +99,7 @@ My original GitHub Pages portfolio, plus a newer React + Vite build — projects
 <!-- PROJECTS:START -->
 | Project | Description | Stack | Demo |
 | :------ | :---------- | :---- | :--- |
+| [LawPath](https://github.com/nazeer-ahmed-cs/LawPath) | my personal assistent | `TypeScript` | — |
 | [Web_Engineering](https://github.com/nazeer-ahmed-cs/Web_Engineering) | Exam_preparation | `TypeScript` | [Live](https://web-engineering-ecru.vercel.app) |
 | [RivalWatch](https://github.com/nazeer-ahmed-cs/RivalWatch) | RivalWatch | `TypeScript` | [Live](https://rivalwatch-eta.vercel.app) |
 | [nazeer-ahmed-portfolio](https://github.com/nazeer-ahmed-cs/nazeer-ahmed-portfolio) | Modern responsive personal portfolio built with React and Vite | `JavaScript` | [Live](https://nazeer-ahmed-portfolio.vercel.app) |
@@ -106,7 +107,6 @@ My original GitHub Pages portfolio, plus a newer React + Vite build — projects
 | [Student-Management-System](https://github.com/nazeer-ahmed-cs/Student-Management-System) | C++ Student Management System for managing records, courses, and academic performance | `C++` | — |
 | [Movie-Recommendation-System](https://github.com/nazeer-ahmed-cs/Movie-Recommendation-System) | Movie recommendation engine using Hash Tables, Graphs, and Max-Heap data structures | `Java` | — |
 | [Employee-Management](https://github.com/nazeer-ahmed-cs/Employee-Management) | Object-oriented Employee Management System with CRUD operations and department management | `Java` | — |
-| [reel-break-enforcer](https://github.com/nazeer-ahmed-cs/reel-break-enforcer) | A Windows app that enforces breaks from reels and short videos | `Python` | — |
 <!-- PROJECTS:END -->
 
 ---
